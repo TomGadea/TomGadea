@@ -1,6 +1,6 @@
 # Hola, soy Tomás Gadea 👋
  
-Estudiante avanzado de **Ingeniería en Sistemas de Computación** en la Universidad Nacional del Sur (Bahía Blanca, Argentina) y **Técnico en Electrónica**. Me gusta aprender y combinar software con hardware.
+Estudiante avanzado de **Ingeniería en Sistemas de Información** en la Universidad Nacional del Sur (Bahía Blanca, Argentina) y **Técnico en Electrónica**. Me gusta aprender y combinar software con hardware.
  
 ## En qué trabajo
  
